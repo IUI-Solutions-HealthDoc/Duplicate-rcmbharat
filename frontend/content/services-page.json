@@ -1,0 +1,61 @@
+{
+  "seo": {
+    "title": "Our Services — RCM Bharat",
+    "description": "Multiple end-to-end Revenue Cycle Management services for healthcare providers — from medical billing and coding to claims adjudication and insurance eligibility."
+  },
+  "header": {
+    "eyebrow": "Our Services",
+    "title": "Multiple services, one coordinated revenue cycle",
+    "description": "Comprehensive and efficient RCM services tailored for healthcare providers. Select any service below for a closer look at what’s included."
+  },
+  "list": {
+    "eyebrow": "Our Services",
+    "title": "End-to-End Healthcare RCM Services",
+    "description": "Streamline your revenue cycle, reduce administrative burden, and improve financial performance with efficient RCM solutions.",
+    "image": "/HomePAge.png"
+  },
+  "faqEyebrow": "Frequently Asked Questions",
+  "faqTitle": "Frequently Asked Questions about Our Services",
+  "faqs": [
+    {
+      "q": "What healthcare RCM services does RCM Bharat offer?",
+      "a": "RCM Bharat provides a comprehensive range of healthcare revenue cycle services, including medical billing and coding, insurance verification and eligibility, claims management, medical transcription, empanelment, and other administrative support services."
+    },
+    {
+      "q": "Can RCM Bharat manage the complete revenue cycle?",
+      "a": "Yes, we offer end-to-end RCM support covering key processes from patient registration and insurance verification to billing, claims, payment posting, denial management, and AR follow-up."
+    },
+    {
+      "q": "Can I choose individual services instead of a complete RCM solution?",
+      "a": "Yes, our services can be selected individually or combined based on your organisation’s specific operational and revenue cycle requirements."
+    },
+    {
+      "q": "How can RCM Bharat help improve revenue cycle efficiency?",
+      "a": "Our services help streamline processes, reduce errors, minimise claim denials, improve collections, and reduce administrative workload."
+    },
+    {
+      "q": "Can your services be customised for different healthcare organisations?",
+      "a": "Yes, our solutions can be tailored to the workflows, requirements, and scale of hospitals, clinics, diagnostic centres, and other healthcare organisations."
+    },
+    {
+      "q": "Do you support different healthcare specialties?",
+      "a": "Yes, our services can support the revenue cycle and administrative requirements of healthcare providers across multiple specialties."
+    },
+    {
+      "q": "How do you ensure accuracy in billing and claims processing?",
+      "a": "We follow structured processes, quality checks, and industry-standard practices to improve accuracy across billing, coding, claims, and related services."
+    },
+    {
+      "q": "Can RCM Bharat help reduce claim denials?",
+      "a": "Yes, our billing, coding, eligibility verification, claims, and denial management services work together to identify and address common causes of claim denials."
+    },
+    {
+      "q": "Can your services work with our existing systems and workflows?",
+      "a": "Yes, our services can be aligned with existing systems and workflows, subject to technical and operational requirements."
+    },
+    {
+      "q": "What are the benefits of outsourcing healthcare RCM services?",
+      "a": "Outsourcing can help reduce administrative burden, improve operational efficiency, strengthen collections, minimise revenue leakage, and allow healthcare providers to focus more on patient care."
+    }
+  ]
+}

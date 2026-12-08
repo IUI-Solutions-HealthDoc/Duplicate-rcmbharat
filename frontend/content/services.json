@@ -1,0 +1,797 @@
+{
+  "items": [
+    {
+      "slug": "medical-billing-coding",
+      "title": "Medical Billing & Coding Services",
+      "image": "/Medical billing.png",
+      "teaser": "Accurate coding and timely submission to minimise errors and denials.",
+      "bannerHeadline": "Billing Accuracy That Delivers",
+      "bannerSubheadline": "Improve claim accuracy, reduce denials, and streamline your revenue cycle with expert medical billing and coding services tailored for healthcare providers.",
+      "whatIsItHeading": "What are Medical Billing & Coding Services?",
+      "whatIsIt": "Medical billing and coding are essential components of the healthcare revenue cycle. Medical coding converts clinical documentation into standardized codes, while medical billing uses these codes to prepare and submit insurance claims for reimbursement. Together, they ensure healthcare providers receive timely and accurate payments while maintaining compliance with industry regulations.",
+      "expertise": [
+        {
+          "title": "Accurate Claim Submission",
+          "desc": "Ensuring clean, compliant, and timely claim submissions to improve payment outcomes and reduce processing delays."
+        },
+        {
+          "title": "Denial & Underpayment Resolution",
+          "desc": "Identifying, analysing, and resolving denied or underpaid claims to recover eligible revenue and improve financial performance."
+        },
+        {
+          "title": "Revenue Recovery",
+          "desc": "Detecting unbilled or missed claims and implementing effective strategies to capture lost revenue opportunities."
+        },
+        {
+          "title": "Proactive Claims Follow-up",
+          "desc": "Actively monitoring and following up on pending and secondary claims to accelerate claim resolution and optimise collections."
+        }
+      ],
+      "benefits": [
+        "Minimise billing errors with precise coding and clean claim submissions.",
+        "Increase first-pass claim acceptance through compliant billing practices.",
+        "Accelerate the claims cycle with timely and accurate submissions.",
+        "Strengthen financial performance through efficient billing and collections.",
+        "Ensure compliance with industry standards and payer guidelines.",
+        "Reduce administrative burden, allowing your staff to focus on patient care.",
+        "Streamline revenue cycle operations to improve efficiency and productivity.",
+        "Gain better financial visibility through accurate reporting and actionable insights."
+      ],
+      "faqs": [
+        {
+          "q": "What are medical billing and coding services?",
+          "a": "Medical coding converts clinical information into standardised codes, while medical billing uses these codes to prepare and submit claims for reimbursement."
+        },
+        {
+          "q": "Why are accurate medical coding and billing important?",
+          "a": "Accurate billing and coding help reduce claim errors, prevent denials, and support timely reimbursements."
+        },
+        {
+          "q": "What types of medical coding do you handle?",
+          "a": "We support coding for various healthcare services, including diagnoses, procedures, consultations, and other billable services."
+        },
+        {
+          "q": "How can RCM Bharat help reduce claim denials?",
+          "a": "We focus on accurate coding, thorough claim checks, and timely submission to identify and minimise common causes of denials."
+        },
+        {
+          "q": "Do you handle insurance claim submissions?",
+          "a": "Yes, our services include preparing and submitting accurate claims to insurance payers."
+        },
+        {
+          "q": "Can you manage rejected and denied claims?",
+          "a": "Yes, we can review rejected and denied claims, identify issues, and support appropriate resubmission and follow-up."
+        },
+        {
+          "q": "How do you ensure coding accuracy?",
+          "a": "Our processes include quality checks and adherence to applicable coding guidelines and payer requirements."
+        },
+        {
+          "q": "Can your billing services integrate with our existing systems?",
+          "a": "Depending on your existing infrastructure, our services can be aligned with your billing and practice management workflows."
+        },
+        {
+          "q": "Do you provide billing and coding for different healthcare specialties?",
+          "a": "Yes, our services can support the requirements of different healthcare specialties and provider types."
+        },
+        {
+          "q": "How can medical billing and coding outsourcing benefit my organisation?",
+          "a": "Outsourcing can reduce administrative workload, improve billing accuracy, accelerate collections, and allow healthcare teams to focus more on patient care."
+        }
+      ],
+      "iconName": "billing"
+    },
+    {
+      "slug": "revenue-cycle-management",
+      "title": "Revenue Cycle Management Services",
+      "image": "/Revenue.png",
+      "teaser": "Every stage of the cycle, from registration to final payment.",
+      "bannerHeadline": "Optimize Every Step of Your Revenue Cycle",
+      "bannerSubheadline": "Streamline financial operations, reduce revenue leakage, and improve cash flow with end-to-end Revenue Cycle Management services.",
+      "whatIsItHeading": "What are Revenue Cycle Management Services?",
+      "whatIsIt": "Revenue Cycle Management (RCM) is the process of managing the financial lifecycle of a patient—from appointment scheduling and insurance verification to claim submission, payment posting, and final payment collection. An effective RCM process helps healthcare providers improve operational efficiency, reduce claim denials, accelerate payments, and maintain a healthy cash flow while ensuring compliance with industry regulations.",
+      "expertise": [
+        {
+          "title": "Patient Registration & Insurance Verification",
+          "desc": "Ensuring accurate patient information and insurance verification to prevent billing errors and claim rejections."
+        },
+        {
+          "title": "Medical Billing & Claims Management",
+          "desc": "Managing the complete billing lifecycle with timely claim submission, tracking, and resolution."
+        },
+        {
+          "title": "Payment Posting & Accounts Receivable Management",
+          "desc": "Accurately posting payments, reconciling accounts, and following up on outstanding balances to improve collections."
+        },
+        {
+          "title": "Denial Management & Appeals",
+          "desc": "Identifying denial trends, managing appeals, and implementing corrective actions to reduce future denials."
+        },
+        {
+          "title": "Revenue Performance Monitoring",
+          "desc": "Providing actionable reports and analytics to help healthcare providers monitor financial performance and identify improvement opportunities."
+        },
+        {
+          "title": "Compliance & Process Optimisation",
+          "desc": "Maintaining regulatory compliance while continuously improving workflows for greater efficiency and accuracy."
+        }
+      ],
+      "benefits": [
+        "Improve cash flow through efficient revenue cycle management.",
+        "Reduce claim denials and payment delays with proactive process management.",
+        "Increase operational efficiency through streamlined workflows.",
+        "Enhance claim accuracy with compliant billing and coding practices.",
+        "Minimise revenue leakage across every stage of the revenue cycle.",
+        "Reduce administrative workload with end-to-end RCM support.",
+        "Gain actionable insights through detailed financial reporting and analytics.",
+        "Enable your team to focus on delivering quality patient care while we manage your revenue cycle."
+      ],
+      "faqs": [
+        {
+          "q": "What is Revenue Cycle Management (RCM)?",
+          "a": "RCM is the process of managing a healthcare organisation’s financial journey from patient registration through final payment."
+        },
+        {
+          "q": "What does your RCM service include?",
+          "a": "Our services can cover patient registration, eligibility verification, medical billing and coding, claims management, denial management, payment posting, and AR follow-up."
+        },
+        {
+          "q": "How can RCM services improve revenue?",
+          "a": "Effective RCM helps reduce claim denials, minimise revenue leakage, improve collections, and accelerate reimbursements."
+        },
+        {
+          "q": "Can you manage the complete revenue cycle?",
+          "a": "Yes, we provide end-to-end RCM support across key stages of the healthcare revenue cycle."
+        },
+        {
+          "q": "How do you help reduce claim denials?",
+          "a": "We identify common billing and coding errors, strengthen claim processes, and follow up on denied or rejected claims."
+        },
+        {
+          "q": "What is denial management in RCM?",
+          "a": "Denial management involves identifying the reasons for claim denials, correcting issues, and taking appropriate action to recover lost or delayed revenue."
+        },
+        {
+          "q": "Do you provide accounts receivable (AR) management?",
+          "a": "Yes, our AR management services focus on tracking outstanding claims, payer follow-ups, and improving collections."
+        },
+        {
+          "q": "How does RCM reduce administrative workload?",
+          "a": "Outsourcing routine billing, claims, and payment-related processes allows healthcare providers to reduce administrative workload and focus on patient care."
+        },
+        {
+          "q": "Can RCM services be customised for our organisation?",
+          "a": "Yes, RCM workflows can be tailored to your organisation’s requirements, processes, and operational needs."
+        },
+        {
+          "q": "What are the benefits of outsourcing RCM services?",
+          "a": "Outsourcing can help improve operational efficiency, reduce administrative costs, strengthen revenue collection, and provide greater visibility into financial performance."
+        }
+      ],
+      "iconName": "cycle"
+    },
+    {
+      "slug": "medical-empanelment",
+      "title": "Medical Empanelment Services",
+      "image": "/MEdical Empanelment.png",
+      "teaser": "Simplified provider enrollment and payer credentialing.",
+      "bannerHeadline": "Making Quality Healthcare More Accessible",
+      "bannerSubheadline": "Simplify provider empanelment with insurers, TPAs, and government healthcare schemes through expert end-to-end support.",
+      "whatIsItHeading": "What are Medical Empanelment Services?",
+      "whatIsIt": "Medical empanelment is the process of enrolling hospitals, clinics, and healthcare providers with insurance companies, Third-Party Administrators (TPAs), corporate organisations, and government healthcare schemes. A successful empanelment process expands your provider network, enables cashless treatment, increases patient accessibility, and creates new revenue opportunities while ensuring compliance with payer requirements.",
+      "expertise": [
+        {
+          "title": "Insurance & TPA Empanelment",
+          "desc": "Managing end-to-end empanelment with insurance providers and TPAs to expand your healthcare network."
+        },
+        {
+          "title": "Government Scheme Empanelment",
+          "desc": "Supporting enrollment under government healthcare programs by managing documentation, applications, and approvals."
+        },
+        {
+          "title": "Documentation & Compliance",
+          "desc": "Preparing, reviewing, and validating all required documents to ensure a smooth and compliant empanelment process."
+        },
+        {
+          "title": "Application Management",
+          "desc": "Handling application submission, status tracking, and coordination with stakeholders until successful onboarding."
+        },
+        {
+          "title": "Renewals & Network Management",
+          "desc": "Managing empanelment renewals, modifications, and ongoing network updates to ensure uninterrupted partnerships."
+        },
+        {
+          "title": "Dedicated Coordination & Support",
+          "desc": "Providing continuous assistance and timely follow-ups to accelerate approvals and resolve empanelment queries."
+        }
+      ],
+      "benefits": [
+        "Expand your network through insurance, TPA, and government scheme empanelment.",
+        "Improve patient accessibility with cashless treatment options.",
+        "Reduce administrative effort through end-to-end empanelment support.",
+        "Accelerate approvals with accurate documentation and proactive follow-ups.",
+        "Ensure compliance with payer and regulatory requirements.",
+        "Strengthen revenue opportunities by expanding your payer network.",
+        "Minimize delays through efficient application and renewal management.",
+        "Focus on patient care while we manage the complete empanelment process."
+      ],
+      "faqs": [
+        {
+          "q": "What are medical empanelment services?",
+          "a": "Medical empanelment involves assessing and onboarding healthcare providers into insurance, corporate, TPA, or other healthcare networks."
+        },
+        {
+          "q": "Why is medical empanelment important?",
+          "a": "Empanelment helps healthcare providers expand their network access, strengthen payer relationships, and reach more patients."
+        },
+        {
+          "q": "What does the empanelment process include?",
+          "a": "The process may include provider documentation, credential verification, application preparation, submission, follow-up, and onboarding."
+        },
+        {
+          "q": "Who can benefit from medical empanelment services?",
+          "a": "Hospitals, clinics, diagnostic centres, and other eligible healthcare providers can benefit from empanelment support."
+        },
+        {
+          "q": "What documents are required for empanelment?",
+          "a": "Requirements vary by payer or organisation but may include provider credentials, licences, registrations, certifications, and facility details."
+        },
+        {
+          "q": "How long does the empanelment process take?",
+          "a": "Timelines vary depending on the payer, documentation, verification requirements, and approval process."
+        },
+        {
+          "q": "Do you manage empanelment documentation?",
+          "a": "Yes, we can assist with organising, reviewing, and preparing the required documentation for submission."
+        },
+        {
+          "q": "Do you follow up with insurance companies and TPAs?",
+          "a": "Yes, our services can include follow-ups with relevant payers and network administrators throughout the empanelment process."
+        },
+        {
+          "q": "Can you help with multiple payer empanelments?",
+          "a": "Yes, we can support empanelment requirements across multiple insurance companies, TPAs, and healthcare networks."
+        },
+        {
+          "q": "What are the benefits of outsourcing medical empanelment?",
+          "a": "Outsourcing can reduce administrative effort, improve documentation accuracy, streamline applications, and help providers complete the empanelment process more efficiently."
+        }
+      ],
+      "iconName": "shield"
+    },
+    {
+      "slug": "integrated-services",
+      "title": "Integrated Services Offerings",
+      "image": "/Integrated.png",
+      "teaser": "A full RCM suite, coordinated across every stage.",
+      "bannerHeadline": "One Solution for Your Entire Revenue Cycle",
+      "bannerSubheadline": "Simplify your revenue cycle with integrated services designed to improve efficiency and support better patient care.",
+      "whatIsItHeading": "What are Integrated Service Offerings?",
+      "whatIsIt": "Integrated Service Offerings bring together every stage of the healthcare revenue cycle under a single, coordinated solution. Instead of managing multiple vendors and disconnected processes, healthcare providers benefit from a unified approach that combines medical billing, coding, insurance verification, claims management, denial management, payment posting, accounts receivable follow-up, and reporting. This integrated model improves operational efficiency, enhances collaboration, and delivers greater financial visibility across the entire revenue cycle.",
+      "expertise": [
+        {
+          "title": "End-to-End Revenue Cycle Management",
+          "desc": "Managing the complete revenue cycle from patient registration to final payment with a seamless, integrated approach."
+        },
+        {
+          "title": "Integrated Billing & Coding",
+          "desc": "Ensuring accurate coding and compliant billing processes to improve claim quality and reduce administrative errors."
+        },
+        {
+          "title": "Claims & Denial Management",
+          "desc": "Monitoring claims throughout their lifecycle while proactively resolving denials and underpayments to improve collections."
+        },
+        {
+          "title": "Insurance Verification & Eligibility",
+          "desc": "Verifying patient insurance coverage and eligibility before services are delivered to reduce billing issues and claim rejections."
+        },
+        {
+          "title": "Accounts Receivable & Payment Management",
+          "desc": "Tracking outstanding balances, posting payments accurately, and accelerating collections through timely follow-ups."
+        },
+        {
+          "title": "Reporting & Performance Analytics",
+          "desc": "Providing actionable insights and performance reports that help healthcare organizations optimize revenue cycle operations."
+        }
+      ],
+      "benefits": [
+        "Eliminate operational silos with a fully integrated revenue cycle solution.",
+        "Improve coordination across billing, coding, claims, and collections.",
+        "Reduce administrative workload through streamlined workflows.",
+        "Increase operational efficiency with standardised processes.",
+        "Improve claim accuracy and reduce payment delays.",
+        "Strengthen financial performance with better revenue visibility.",
+        "Ensure compliance with industry standards and payer guidelines.",
+        "Scale your revenue cycle operations as your organisation grows."
+      ],
+      "faqs": [
+        {
+          "q": "What are integrated healthcare service offerings?",
+          "a": "Integrated services bring multiple healthcare administrative and revenue cycle functions together through a coordinated approach."
+        },
+        {
+          "q": "What services does RCM Bharat offer?",
+          "a": "Our services include medical billing and coding, claims management, denial management, AR management, payment posting, and revenue cycle management."
+        },
+        {
+          "q": "Can I choose individual services instead of a complete solution?",
+          "a": "Yes, services can be selected individually or combined based on your organisation’s specific requirements."
+        },
+        {
+          "q": "How do integrated services improve RCM efficiency?",
+          "a": "Integrating multiple processes helps improve coordination, reduce delays, minimise errors, and create a more streamlined workflow."
+        },
+        {
+          "q": "Can you manage the complete revenue cycle?",
+          "a": "Yes, we can support key revenue cycle processes from patient registration through claims and final payment."
+        },
+        {
+          "q": "How do integrated services help reduce claim denials?",
+          "a": "Coordinated billing, coding, claims review, and denial management help identify and address issues more effectively."
+        },
+        {
+          "q": "Can your services integrate with our existing systems?",
+          "a": "Our services can be aligned with your existing workflows and technology environment, subject to system compatibility."
+        },
+        {
+          "q": "Do you provide customised service solutions?",
+          "a": "Yes, we can structure service offerings according to your operational needs, specialty, and revenue cycle requirements."
+        },
+        {
+          "q": "How do integrated services reduce administrative workload?",
+          "a": "By managing multiple revenue cycle functions through a coordinated service model, we help reduce manual effort and administrative complexity."
+        },
+        {
+          "q": "What are the benefits of an integrated RCM approach?",
+          "a": "An integrated approach can improve process efficiency, reduce revenue leakage, strengthen collections, and provide better visibility across the revenue cycle."
+        }
+      ],
+      "iconName": "layers"
+    },
+    {
+      "slug": "insurance-verification",
+      "title": "Insurance Verification Services",
+      "image": "/Insurance verification.png",
+      "teaser": "Eligibility checked before treatment begins.",
+      "bannerHeadline": "Smarter Insurance Verification Starts Here",
+      "bannerSubheadline": "Prevent claim denials and billing delays with accurate insurance verification services that ensure a smoother revenue cycle.",
+      "whatIsItHeading": "What are Insurance Verification Services?",
+      "whatIsIt": "Insurance verification is the process of confirming a patient's insurance coverage, eligibility, benefits, co-payments, deductibles, and authorisation requirements before healthcare services are provided. By validating insurance details upfront, healthcare providers can reduce claim denials, improve billing accuracy, enhance patient financial transparency, and create a more efficient revenue cycle.",
+      "expertise": [
+        {
+          "title": "Insurance Eligibility Verification",
+          "desc": "Verifying active insurance coverage and patient eligibility before every scheduled appointment."
+        },
+        {
+          "title": "Benefits & Coverage Validation",
+          "desc": "Confirming co-payments, deductibles, coinsurance, coverage limitations, and out-of-pocket responsibilities."
+        },
+        {
+          "title": "Prior Authorization Support",
+          "desc": "Identifying authorisation requirements and assisting with timely approvals to avoid treatment and billing delays."
+        },
+        {
+          "title": "Coordination of Benefits",
+          "desc": "Validating primary and secondary insurance coverage to ensure accurate claim submission."
+        },
+        {
+          "title": "Policy & Demographic Verification",
+          "desc": "Reviewing patient demographics and insurance information to eliminate billing discrepancies."
+        },
+        {
+          "title": "Real-Time Payer Verification",
+          "desc": "Working directly with insurance providers to verify coverage details and support faster claim processing."
+        }
+      ],
+      "benefits": [
+        "Verify patient coverage before services are delivered.",
+        "Reduce claim denials caused by eligibility and coverage issues.",
+        "Improve billing accuracy through validated insurance information.",
+        "Minimise payment delays with proactive verification.",
+        "Enhance patient financial transparency and communication.",
+        "Reduce administrative workload for front-office teams.",
+        "Strengthen revenue cycle efficiency with accurate payer information.",
+        "Improve patient satisfaction by preventing unexpected billing issues."
+      ],
+      "faqs": [
+        {
+          "q": "What are insurance verification services?",
+          "a": "Insurance verification involves confirming a patient’s insurance coverage, eligibility, and benefits before receiving healthcare services."
+        },
+        {
+          "q": "Why is insurance verification important?",
+          "a": "Accurate verification helps identify coverage limitations, reduce claim issues, and minimise unexpected billing for patients and providers."
+        },
+        {
+          "q": "What information is verified?",
+          "a": "We can verify eligibility, coverage, benefits, deductibles, copayments, coinsurance, and other relevant policy details."
+        },
+        {
+          "q": "When should insurance verification be completed?",
+          "a": "Ideally, insurance eligibility and benefits should be verified before the patient’s scheduled appointment or service."
+        },
+        {
+          "q": "How does insurance verification reduce claim denials?",
+          "a": "Verifying coverage and benefits upfront helps identify eligibility issues and incorrect insurance information before claims are submitted."
+        },
+        {
+          "q": "Do you verify different types of insurance plans?",
+          "a": "Yes, verification can be performed across various health insurance plans, subject to payer and service requirements."
+        },
+        {
+          "q": "Can you handle insurance verification for multiple patients?",
+          "a": "Yes, our services can support high-volume verification requirements for healthcare providers and organisations."
+        },
+        {
+          "q": "How does insurance verification improve the patient experience?",
+          "a": "Accurate benefit information helps patients better understand their coverage and potential out-of-pocket expenses."
+        },
+        {
+          "q": "Can insurance verification be integrated with our existing workflow?",
+          "a": "Yes, our services can be aligned with your existing registration, scheduling, and billing workflows."
+        },
+        {
+          "q": "What are the benefits of outsourcing insurance verification?",
+          "a": "Outsourcing can reduce administrative workload, improve eligibility accuracy, minimise claim-related issues, and support smoother revenue cycle operations."
+        }
+      ],
+      "iconName": "check"
+    },
+    {
+      "slug": "denial-management-services",
+      "title": "Denial Management Services",
+      "image": "/denial.png",
+      "teaser": "Identify, resolve, and prevent claim denials to recover eligible revenue and strengthen your revenue cycle.",
+      "bannerHeadline": "Turn Denials Into Revenue.",
+      "bannerSubheadline": "Identify, resolve, and prevent claim denials to recover eligible revenue, reduce payment delays, and strengthen your revenue cycle.",
+      "whatIsItHeading": "What are Denial Management Services?",
+      "whatIsIt": "Denial Management Services involve identifying, analysing, correcting, and resolving denied or rejected healthcare claims to help providers recover eligible revenue. Effective denial management also focuses on understanding the root causes of denials and preventing recurring issues. RCM Bharat combines experienced professionals, structured workflows, and proactive payer follow-ups to help healthcare organisations reduce avoidable denials, accelerate claim resolution, and improve overall revenue cycle performance.",
+      "expertise": [
+        {
+          "title": "Denial Identification & Categorisation",
+          "desc": "Tracking and categorising denied claims to identify trends, recurring issues, and revenue risks."
+        },
+        {
+          "title": "Root Cause Analysis",
+          "desc": "Analysing denial patterns to identify underlying billing, coding, documentation, eligibility, and payer-related issues."
+        },
+        {
+          "title": "Denial Follow-up",
+          "desc": "Proactively following up with payers to track claim status, resolve issues, and accelerate payment."
+        },
+        {
+          "title": "Appeals & Resubmissions",
+          "desc": "Preparing accurate corrections, supporting documentation, and timely appeals to recover eligible revenue."
+        },
+        {
+          "title": "Underpayment Identification",
+          "desc": "Reviewing payments against expected reimbursement to identify underpaid claims and initiate appropriate follow-up."
+        },
+        {
+          "title": "Denial Prevention",
+          "desc": "Using denial insights to improve processes, address recurring issues, and reduce future claim rejections."
+        }
+      ],
+      "benefits": [
+        "Reduce avoidable claim denials and payment delays.",
+        "Recover eligible revenue from denied and underpaid claims.",
+        "Identify recurring issues affecting claim acceptance.",
+        "Improve first-pass claim acceptance through corrective action.",
+        "Accelerate claim resolution with proactive payer follow-ups.",
+        "Reduce revenue leakage caused by unresolved claims.",
+        "Improve visibility into denial trends and revenue risks.",
+        "Strengthen overall revenue cycle efficiency and financial performance."
+      ],
+      "faqs": [
+        {
+          "q": "What are denial management services?",
+          "a": "Denial management services involve identifying, analysing, correcting, and resolving denied or rejected healthcare claims to help providers recover eligible revenue."
+        },
+        {
+          "q": "Why is denial management important?",
+          "a": "Effective denial management helps reduce revenue loss, improve claim resolution, minimise payment delays, and prevent recurring claim issues."
+        },
+        {
+          "q": "What are common causes of claim denials?",
+          "a": "Common causes include coding errors, missing documentation, eligibility issues, incorrect patient information, authorization problems, duplicate claims, and payer-specific requirements."
+        },
+        {
+          "q": "How does denial management help reduce future denials?",
+          "a": "By analysing denial patterns and identifying root causes, providers can correct process gaps and implement preventive measures to reduce recurring denials."
+        },
+        {
+          "q": "What is included in your denial management process?",
+          "a": "Our process includes denial identification, categorisation, root cause analysis, payer follow-up, corrections, appeals, resubmissions, and denial reporting."
+        },
+        {
+          "q": "Do you handle denied and underpaid claims?",
+          "a": "Yes. We support both denied claims and underpaid claims, helping identify payment discrepancies and pursue eligible revenue."
+        },
+        {
+          "q": "Can you manage high-volume claim denials?",
+          "a": "Yes, our denial management services can support routine and high-volume claim requirements based on the provider's needs."
+        },
+        {
+          "q": "How do you prioritise denied claims?",
+          "a": "Claims can be prioritised based on factors such as claim value, denial reason, payer, filing deadlines, and recovery potential to focus efforts where they can have the greatest financial impact."
+        },
+        {
+          "q": "Do you provide denial reporting and analysis?",
+          "a": "Yes. Denial trends and patterns can be analysed to provide better visibility into recurring issues, payer performance, and revenue risks."
+        },
+        {
+          "q": "What are the benefits of outsourcing denial management?",
+          "a": "Outsourcing can help healthcare providers reduce administrative workload, improve denial resolution, recover eligible revenue, identify recurring issues, and strengthen overall RCM performance."
+        }
+      ],
+      "iconName": "invoice"
+    },
+    {
+      "slug": "medical-transcription",
+      "title": "Medical Transcription Services",
+      "image": "/Medical transcription.png",
+      "teaser": "Physician dictations into structured documentation.",
+      "bannerHeadline": "Turning Dictation into Accurate Records",
+      "bannerSubheadline": "Transform physician dictations into accurate, secure, and compliant medical documentation with our expert medical transcription services.",
+      "whatIsItHeading": "What are Medical Transcription Services?",
+      "whatIsIt": "Medical transcription is the process of converting physicians' voice recordings and clinical dictations into accurate, structured, and secure medical documents. These records become an essential part of the patient's medical history, supporting clinical decision-making, regulatory compliance, and efficient healthcare operations. Accurate transcription also improves documentation quality, reduces administrative workload, and helps maintain complete patient records.",
+      "expertise": [
+        {
+          "title": "Clinical Documentation",
+          "desc": "Transcribing physician dictations, consultation notes, discharge summaries, operative reports, and diagnostic reports with precision."
+        },
+        {
+          "title": "Medical Terminology Expertise",
+          "desc": "Ensuring accurate documentation using standardized medical terminology, abbreviations, and specialty-specific language."
+        },
+        {
+          "title": "Quality Assurance & Proofreading",
+          "desc": "Performing multiple quality checks to deliver accurate, consistent, and error-free medical records."
+        },
+        {
+          "title": "Secure & Confidential Processes",
+          "desc": "Maintaining strict data security and confidentiality through compliant documentation practices."
+        },
+        {
+          "title": "Quick Turnaround Times",
+          "desc": "Delivering completed transcripts within agreed timelines to support uninterrupted clinical workflows."
+        },
+        {
+          "title": "EHR & EMR Ready Documentation",
+          "desc": "Providing structured transcripts that can be seamlessly integrated into Electronic Health Records (EHR) and Electronic Medical Records (EMR) systems."
+        }
+      ],
+      "benefits": [
+        "Improve the accuracy and consistency of clinical documentation.",
+        "Reduce physicians' administrative workload and documentation time.",
+        "Maintain complete, organized, and easily accessible patient records.",
+        "Ensure compliance with healthcare documentation standards.",
+        "Minimize documentation errors through rigorous quality checks.",
+        "Accelerate document turnaround to support clinical workflows.",
+        "Enhance communication across healthcare teams with standardized records.",
+        "Allow healthcare professionals to focus more on patient care than paperwork."
+      ],
+      "faqs": [
+        {
+          "q": "What are medical transcription services?",
+          "a": "Medical transcription converts physicians’ and healthcare professionals’ voice recordings into accurate, structured medical documents."
+        },
+        {
+          "q": "Why is accurate medical transcription important?",
+          "a": "Accurate transcription supports proper documentation, efficient workflows, and better accessibility of patient information."
+        },
+        {
+          "q": "What types of documents do you transcribe?",
+          "a": "We can support clinical notes, consultation reports, discharge summaries, operative reports, diagnostic reports, and other medical documentation."
+        },
+        {
+          "q": "How do you ensure transcription accuracy?",
+          "a": "Our processes include trained professionals, quality checks, and adherence to medical terminology and documentation standards."
+        },
+        {
+          "q": "Can you handle different medical specialties?",
+          "a": "Yes, our transcription services can support documentation requirements across various medical specialties."
+        },
+        {
+          "q": "Do you provide transcription from audio recordings?",
+          "a": "Yes, we can convert healthcare professionals’ audio recordings into structured and readable medical documents."
+        },
+        {
+          "q": "How quickly can medical transcripts be delivered?",
+          "a": "Turnaround time depends on the volume, document type, and specific requirements of the healthcare organisation."
+        },
+        {
+          "q": "How do you maintain patient data confidentiality?",
+          "a": "We follow appropriate security and confidentiality practices to help protect sensitive patient and healthcare information."
+        },
+        {
+          "q": "Can medical transcription integrate with existing workflows?",
+          "a": "Yes, our services can be aligned with existing documentation processes and systems, depending on technical requirements."
+        },
+        {
+          "q": "What are the benefits of outsourcing medical transcription?",
+          "a": "Outsourcing can reduce documentation workload, improve turnaround times, support accuracy, and allow healthcare professionals to focus more on patient care."
+        }
+      ],
+      "iconName": "mic"
+    },
+    {
+      "slug": "claims-adjudication",
+      "title": "Health Claims Adjudication",
+      "image": "/HealthCare Claims.png",
+      "teaser": "Claims reviewed and validated against payer policy.",
+      "bannerHeadline": "Built on Accuracy and Compliance",
+      "bannerSubheadline": "Ensure accurate, compliant, and timely claim adjudication to improve payment outcomes and strengthen your revenue cycle.",
+      "whatIsItHeading": "What is Healthcare Claims Adjudication?",
+      "whatIsIt": "Healthcare claims adjudication is the process of reviewing, validating, and evaluating medical claims to determine whether they meet payer requirements and should be approved, denied, or adjusted. It involves verifying patient eligibility, coverage, coding accuracy, medical necessity, and policy compliance before a payment decision is made. An effective adjudication process helps healthcare providers reduce errors, improve claim accuracy, and achieve better financial outcomes.",
+      "expertise": [
+        {
+          "title": "Claims Review & Validation",
+          "desc": "Thoroughly reviewing claims to ensure accuracy, completeness, and compliance before submission."
+        },
+        {
+          "title": "Coverage & Policy Verification",
+          "desc": "Validating patient eligibility, insurance coverage, and policy requirements to minimize claim discrepancies."
+        },
+        {
+          "title": "Coding & Documentation Audit",
+          "desc": "Reviewing medical coding and supporting documentation to ensure adherence to payer guidelines."
+        },
+        {
+          "title": "Denial Analysis & Resolution",
+          "desc": "Identifying the root causes of denied claims and implementing corrective actions to improve future claim acceptance."
+        },
+        {
+          "title": "Payment Determination Support",
+          "desc": "Evaluating claims against payer policies to facilitate accurate payment decisions and reduce revenue leakage."
+        },
+        {
+          "title": "Quality & Compliance Management",
+          "desc": "Maintaining high standards of quality and regulatory compliance throughout the adjudication process."
+        }
+      ],
+      "benefits": [
+        "Improve claim accuracy through comprehensive claim validation.",
+        "Reduce claim denials by ensuring compliance with payer guidelines.",
+        "Accelerate claim processing with efficient adjudication workflows.",
+        "Minimize revenue leakage by identifying claim discrepancies early.",
+        "Strengthen compliance with healthcare regulations and industry standards.",
+        "Improve payment outcomes through accurate claims evaluation.",
+        "Enhance operational efficiency with standardized adjudication processes.",
+        "Support sustainable financial performance with better claim management."
+      ],
+      "faqs": [
+        {
+          "q": "What is healthcare claims adjudication?",
+          "a": "Claims adjudication is the process of reviewing healthcare claims to determine whether they meet payer requirements and what amount should be reimbursed."
+        },
+        {
+          "q": "What does the claims adjudication process involve?",
+          "a": "It typically involves reviewing patient, provider, coding, coverage, and claim details before determining the appropriate payment or denial."
+        },
+        {
+          "q": "Why is accurate claims adjudication important?",
+          "a": "Accurate adjudication helps ensure appropriate claim decisions, reduce payment errors, and improve overall claims efficiency."
+        },
+        {
+          "q": "How can claims adjudication reduce claim denials?",
+          "a": "Reviewing claims against coverage, coding, and payer rules can help identify issues and support accurate claim processing."
+        },
+        {
+          "q": "What types of claims can be adjudicated?",
+          "a": "Claims can include various healthcare services such as consultations, procedures, diagnostics, hospitalisation, and other covered services."
+        },
+        {
+          "q": "How do you handle complex healthcare claims?",
+          "a": "Complex claims are reviewed against relevant policy, clinical, coding, and payer requirements to support accurate decisions."
+        },
+        {
+          "q": "How does claims adjudication impact the revenue cycle?",
+          "a": "Efficient adjudication can help improve payment accuracy, reduce processing delays, and support timely reimbursements."
+        },
+        {
+          "q": "Can claims be reviewed for errors before adjudication?",
+          "a": "Yes, claims can be reviewed for missing information, coding inconsistencies, eligibility issues, and other potential errors."
+        },
+        {
+          "q": "Can you manage high volumes of healthcare claims?",
+          "a": "Yes, our processes can support high-volume claim review and processing requirements based on client needs."
+        },
+        {
+          "q": "What are the benefits of outsourcing claims adjudication?",
+          "a": "Outsourcing can help improve processing efficiency, reduce administrative workload, minimise errors, and support more consistent claim outcomes."
+        }
+      ],
+      "iconName": "scale"
+    },
+    {
+      "slug": "insurance-eligibility",
+      "title": "Insurance Eligibility Services",
+      "image": "/Secure Healthcare Workflow Infographic.png",
+      "teaser": "Coverage confirmed before services are provided.",
+      "bannerHeadline": "Eligibility Verified. Claims Simplified.",
+      "bannerSubheadline": "Verify patient insurance eligibility with confidence to reduce claim denials, improve billing accuracy, and streamline your revenue cycle.",
+      "whatIsItHeading": "What are Insurance Eligibility Services?",
+      "whatIsIt": "Insurance Eligibility Services involve verifying a patient's insurance coverage, policy status, benefits, and eligibility before healthcare services are provided. By confirming eligibility in advance, healthcare providers can minimise claim rejections, improve billing accuracy, reduce administrative workload, and create a smoother patient experience while strengthening revenue cycle performance.",
+      "expertise": [
+        {
+          "title": "Eligibility Verification",
+          "desc": "Confirming active insurance coverage and patient eligibility before appointments and medical procedures."
+        },
+        {
+          "title": "Benefits Validation",
+          "desc": "Verifying co-payments, deductibles, policy limits, and covered services to eliminate billing uncertainties."
+        },
+        {
+          "title": "Policy & Demographic Review",
+          "desc": "Validating patient and insurance information to ensure accurate claim submission."
+        },
+        {
+          "title": "Prior Authorization Support",
+          "desc": "Identifying authorisation requirements and assisting with timely approvals to prevent treatment and billing delays."
+        },
+        {
+          "title": "Coordination of Benefits",
+          "desc": "Reviewing primary and secondary insurance coverage to ensure proper claim processing and payment coordination."
+        },
+        {
+          "title": "Real-Time Eligibility Checks",
+          "desc": "Performing timely verification with insurance providers to support faster billing and reduce claim-related issues."
+        }
+      ],
+      "benefits": [
+        "Verify patient coverage before healthcare services are delivered.",
+        "Reduce claim denials caused by eligibility-related errors.",
+        "Improve billing accuracy with verified insurance information.",
+        "Accelerate claim processing through proactive eligibility checks.",
+        "Minimise administrative workload with streamlined verification workflows.",
+        "Improve financial transparency for both providers and patients.",
+        "Strengthen revenue cycle efficiency with accurate eligibility validation.",
+        "Enhance the patient experience by preventing unexpected billing issues."
+      ],
+      "faqs": [
+        {
+          "q": "What are insurance eligibility services?",
+          "a": "Insurance eligibility services verify whether a patient’s health insurance is active and covers the planned healthcare services."
+        },
+        {
+          "q": "Why is insurance eligibility verification important?",
+          "a": "It helps identify coverage issues early, reduce claim denials, and minimise unexpected billing for patients and providers."
+        },
+        {
+          "q": "What information is checked during eligibility verification?",
+          "a": "We can verify policy status, coverage dates, benefits, deductibles, copayments, coinsurance, and other relevant details."
+        },
+        {
+          "q": "When should insurance eligibility be verified?",
+          "a": "Ideally, eligibility should be verified before the patient receives services to identify potential coverage issues in advance."
+        },
+        {
+          "q": "How does eligibility verification reduce claim denials?",
+          "a": "Confirming active coverage and patient insurance details before service helps prevent common eligibility-related claim rejections."
+        },
+        {
+          "q": "What types of insurance can you verify?",
+          "a": "We can support verification across different health insurance plans and payers, based on the provider’s requirements."
+        },
+        {
+          "q": "Can you handle high-volume eligibility verification?",
+          "a": "Yes, our services can support both routine and high-volume eligibility verification requirements."
+        },
+        {
+          "q": "How does eligibility verification improve the patient experience?",
+          "a": "It provides greater clarity around insurance coverage and potential out-of-pocket expenses before treatment."
+        },
+        {
+          "q": "Can eligibility verification be integrated with our existing workflow?",
+          "a": "Yes, the process can be aligned with existing patient registration, scheduling, billing, and RCM workflows."
+        },
+        {
+          "q": "What are the benefits of outsourcing insurance eligibility services?",
+          "a": "Outsourcing can reduce administrative workload, improve verification accuracy, minimise eligibility-related denials, and support a smoother revenue cycle."
+        }
+      ],
+      "iconName": "idcard"
+    }
+  ]
+}

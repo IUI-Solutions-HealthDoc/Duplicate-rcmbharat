@@ -1,0 +1,91 @@
+{
+  "logo": "/logo.png",
+  "logoAlt": "RCM Bharat Private Limited",
+  "navLinks": [
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/about",
+      "label": "About"
+    },
+    {
+      "href": "/leadership",
+      "label": "Leadership"
+    },
+    {
+      "href": "/services",
+      "label": "Services"
+    },
+    {
+      "href": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "headerButton": {
+    "label": "Talk to our team",
+    "href": "/contact"
+  },
+  "footer": {
+    "about": "Bharat RCM is a leading provider of outsourced healthcare and Revenue Cycle Management (RCM) services based in Noida, India.",
+    "navigate": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      }
+    ],
+    "services": [
+      {
+        "label": "Medical Billing & Coding",
+        "href": "/services/medical-billing-coding"
+      },
+      {
+        "label": "Revenue Cycle Management",
+        "href": "/services/revenue-cycle-management"
+      },
+      {
+        "label": "Medical Empanelment",
+        "href": "/services/medical-empanelment"
+      },
+      {
+        "label": "Insurance Verification",
+        "href": "/services/insurance-verification"
+      }
+    ],
+    "email": "enquiry@bharatrcm.co",
+    "emailHref": "mailto:enquiry@bharatrcm.com",
+    "phone": "+91 84483 92894",
+    "phoneHref": "tel:8448392894",
+    "address": "A-60, Sector-2, Noida,\nUttar Pradesh 201301",
+    "linkedin": "https://www.linkedin.com/company/rcm-bharat/?viewAsMember=true",
+    "instagram": "https://www.instagram.com/rcmbharatrcm/",
+    "copyright": "© 2026 RCM Bharat. All rights reserved.",
+    "note": "Made for healthcare providers, by people who read the fine print."
+  },
+  "cta": {
+    "eyebrow": "Got any queries?",
+    "title": "We’re here to answer them",
+    "text": "Connect with our revenue cycle experts for a personalized consultation.",
+    "button": {
+      "label": "Talk to our team",
+      "href": "/contact"
+    }
+  }
+}

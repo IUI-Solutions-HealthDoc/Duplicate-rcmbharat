@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Our Leadership — RCM Bharat",
+    "description": "Meet the visionaries guiding RCM Bharat towards excellence in healthcare revenue cycle management."
+  },
+  "eyebrow": "Leadership",
+  "title": "Our Leadership",
+  "description": "Meet the visionaries guiding RCM Bharat towards excellence in healthcare revenue cycle management.",
+  "leaders": [
+    {
+      "image": "",
+      "orientation": "portrait",
+      "heading": "Founder's Message",
+      "name": "Akhileshwar K. Singh",
+      "title": "Founder",
+      "paragraphs": [
+        "At RCM Bharat, I believe healthcare organisations deserve more than just efficient financial operations—they deserve a trusted partner who understands the complexities of healthcare and the importance of every interaction within the revenue cycle.",
+        "With decades of experience across the healthcare and insurance sectors, I have seen how effective processes, accuracy, and technology can transform healthcare operations. RCM Bharat was built with this understanding—to help healthcare providers simplify complexities, improve financial performance, and focus on what matters most: delivering quality patient care.",
+        "Our commitment is to build lasting partnerships through integrity, expertise, innovation, and consistent service excellence. As healthcare continues to evolve, we remain focused on creating solutions that deliver measurable value and support sustainable growth.",
+        "Thank you for being a part of our journey."
+      ]
+    }
+  ]
+}

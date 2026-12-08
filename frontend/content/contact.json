@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Contact Us — RCM Bharat",
+    "description": "Got any queries? We're here to answer them. Get in touch with the RCM Bharat team."
+  },
+  "eyebrow": "Got any queries?",
+  "title": "We’re here to answer them",
+  "description": "Whether you’re exploring RCM Bharat for the first time or ready to talk specifics, our team responds quickly and personally — no call centre, no chatbot.",
+  "cards": [
+    {
+      "label": "Email us",
+      "value": "enquiry@bharatrcm.co",
+      "href": "mailto:enquiry@bharatrcm.co"
+    },
+    {
+      "label": "Call us",
+      "value": "+91 84483 92894",
+      "href": "tel:8448392894"
+    },
+    {
+      "label": "Visit us",
+      "value": "A-60, Sector-2, Noida, UP 201301",
+      "href": "https://maps.google.com/?q=A-60,Sector-2,Noida,Uttar+Pradesh+201301"
+    }
+  ],
+  "successEmail": "info@bharatrcm.com"
+}

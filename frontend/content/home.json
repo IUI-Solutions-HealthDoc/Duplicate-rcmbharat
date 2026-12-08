@@ -1,0 +1,205 @@
+{
+  "seo": {
+    "title": "RCM Bharat — Where Healthcare Meets Financial Excellence",
+    "description": "Accurate billing and intelligent RCM solutions that strengthen financial outcomes for healthcare providers across India."
+  },
+  "hero": {
+    "eyebrow": "Healthcare Revenue Cycle Management",
+    "headline": "Where healthcare meets",
+    "highlight": "financial excellence",
+    "subtitle": "Accurate billing and intelligent RCM solutions that strengthen financial outcomes for healthcare providers across India.",
+    "primary": {
+      "label": "Talk to our team",
+      "href": "#contact"
+    },
+    "secondary": {
+      "label": "Explore services",
+      "href": "#services"
+    },
+    "chartLabel": "Revenue Acceleration",
+    "chartValue": "+42.8%",
+    "chartUnit": "Collection Yield",
+    "badge": "Live Performance",
+    "peak": "Peak Recovery Rate: 99.2%",
+    "footnote": "99.4% Clean Claims",
+    "steps": [
+      "Registration",
+      "Coding",
+      "Claims",
+      "Payment"
+    ]
+  },
+  "journey": {
+    "label": "Bharat RCM Journey",
+    "tagline": "From partnership to performance",
+    "stages": [
+      {
+        "eyebrow": "Partnership",
+        "titleBefore": "We start with",
+        "titleAccent": "partnership",
+        "titleAfter": ", not a package.",
+        "description": "Every hospital has its own people, processes, priorities, and challenges. Bharat RCM begins by understanding your goals, aligning with your team, and building a partnership focused on measurable improvement.",
+        "image": "/patnership.png",
+        "caption": "The beginning · understanding your goals and priorities",
+        "outcome": "Aligned around your goals"
+      },
+      {
+        "eyebrow": "Hospital Analysis",
+        "titleBefore": "Before we",
+        "titleAccent": "analyze",
+        "titleAfter": ", we understand.",
+        "description": "We study how your hospital actually operates — from registration and billing to coding, claims, denials, accounts receivable, payments, reporting, and quality processes. We identify gaps, friction, and opportunities across the revenue cycle.",
+        "image": "/analysis_hospital.png",
+        "caption": "The current state · mapping workflows and finding gaps",
+        "outcome": "Every gap becomes an opportunity"
+      },
+      {
+        "eyebrow": "Hospital Optimization",
+        "titleBefore": "We turn gaps into",
+        "titleAccent": "stronger systems",
+        "titleAfter": ".",
+        "description": "Once the challenges are clear, Bharat RCM works with your teams to standardize workflows, improve coordination, strengthen processes, and create greater visibility across hospital operations.",
+        "image": "/hospital_optimisation.png",
+        "caption": "The transformation · from fragmented processes to structured workflows",
+        "outcome": "From complexity to structure"
+      },
+      {
+        "eyebrow": "Quality & Accreditation",
+        "titleBefore": "We build",
+        "titleAccent": "quality",
+        "titleAfter": " into the system.",
+        "description": "A stronger hospital needs structured processes, documentation, quality controls, and continual improvement. Bharat RCM supports organizations in their quality and accreditation journey, including readiness for applicable NABH, NABL, and QCI requirements.",
+        "image": "/quality.png",
+        "caption": "Quality & accreditation · building structured and measurable systems",
+        "outcome": "Quality built into the process"
+      },
+      {
+        "eyebrow": "Revenue Cycle Management",
+        "titleBefore": "We strengthen your",
+        "titleAccent": "revenue cycle",
+        "titleAfter": ".",
+        "description": "From medical billing and coding to claims, denial management, accounts receivable, payment posting, reporting, and continuous improvement — Bharat RCM helps create a revenue cycle that is structured, visible, measurable, and optimized.",
+        "image": "/revenuecm.png",
+        "caption": "The outcome · a stronger, measurable and optimized revenue cycle",
+        "outcome": "Continuous revenue-cycle improvement"
+      }
+    ]
+  },
+  "quality": {
+    "eyebrow": "Quality & Compliance",
+    "title": "Quality &",
+    "highlight": "Accreditation",
+    "titleAfter": "Services",
+    "description": "From certification and accreditation to continuous quality enhancement, we help healthcare organisations build stronger processes, improve compliance, and create sustainable systems for better patient care.",
+    "cards": [
+      {
+        "title": "QCI Certification",
+        "tag": "QUALITY COUNCIL OF INDIA",
+        "logo": "/qcilogo.jpg",
+        "description": "Support healthcare organisations in meeting Quality Council of India (QCI) requirements and achieving relevant certifications.",
+        "points": [
+          "Quality management systems",
+          "Process standardization",
+          "Documentation & records",
+          "Internal audits"
+        ]
+      },
+      {
+        "title": "Entry-Level NABH Certification",
+        "tag": "ENTRY-LEVEL FRAMEWORK",
+        "logo": "/entryNABH.jpg",
+        "description": "Help smaller healthcare facilities establish basic quality and patient-safety systems under NABH's entry-level framework.",
+        "points": [
+          "Gap assessment",
+          "SOP & policy development",
+          "Patient safety processes",
+          "Staff training & awareness"
+        ]
+      },
+      {
+        "title": "NABH Accreditation",
+        "tag": "HOSPITAL QUALITY",
+        "logo": "/NABH.png",
+        "description": "End-to-end support for healthcare organisations preparing for and achieving NABH accreditation.",
+        "points": [
+          "NABH standards implementation",
+          "Quality indicators",
+          "Internal audits",
+          "CAPA management"
+        ]
+      },
+      {
+        "title": "NABL Accreditation",
+        "tag": "LABORATORY QUALITY",
+        "logo": "/NABL.png",
+        "description": "Support diagnostic laboratories in implementing quality systems and meeting NABL accreditation requirements.",
+        "points": [
+          "Quality management systems",
+          "Equipment & calibration",
+          "Quality control",
+          "Laboratory documentation"
+        ]
+      },
+      {
+        "title": "Quality Enhancement Services",
+        "tag": "CONTINUOUS IMPROVEMENT",
+        "logo": "/qualityEnhancement.jpg",
+        "description": "Help healthcare organisations strengthen existing processes, improve quality standards, and maintain continuous compliance.",
+        "points": [
+          "Process improvement",
+          "Quality monitoring",
+          "Compliance enhancement",
+          "Continuous improvement"
+        ]
+      }
+    ],
+    "panelEyebrow": "Quality Enhancement",
+    "panelTitle": "More than",
+    "panelHighlight": "accreditation.",
+    "panelTitleAfter": "Sustainable quality.",
+    "panelText": "Help healthcare organisations strengthen existing processes, improve quality standards, and maintain continuous compliance — building systems that consistently deliver safe, efficient, and patient-centered care.",
+    "metrics": [
+      {
+        "label": "Focus",
+        "value": "Better Systems"
+      },
+      {
+        "label": "Approach",
+        "value": "Continuous Improvement"
+      }
+    ],
+    "button": {
+      "label": "Discuss your quality goals",
+      "href": "#contact"
+    },
+    "stepsEyebrow": "Our approach",
+    "stepsTitle": "From assessment to continuous improvement",
+    "steps": [
+      {
+        "title": "Assess",
+        "description": "Understand your current processes, documentation, workflows, and quality systems."
+      },
+      {
+        "title": "Identify Gaps",
+        "description": "Map existing practices against applicable standards and identify improvement opportunities."
+      },
+      {
+        "title": "Implement",
+        "description": "Develop practical policies, SOPs, forms, workflows, and quality-management systems."
+      },
+      {
+        "title": "Train",
+        "description": "Build staff awareness and competency through structured quality and compliance training."
+      },
+      {
+        "title": "Audit",
+        "description": "Monitor implementation through internal assessments, audits, indicators, and documentation reviews."
+      },
+      {
+        "title": "Improve",
+        "description": "Use findings, CAPA, and performance data to create sustainable continuous improvement."
+      }
+    ],
+    "closing": "From assessment to implementation and continuous improvement, we help healthcare organisations turn quality standards into practical, measurable systems."
+  }
+}

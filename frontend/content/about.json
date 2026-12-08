@@ -1,0 +1,135 @@
+{
+  "seo": {
+    "title": "About Us — RCM Bharat",
+    "description": "RCM Bharat is one of India's leading Revenue Cycle Management providers, headquartered in Noida, Uttar Pradesh (Delhi NCR), managing the complete revenue cycle for healthcare organisations."
+  },
+  "intro": {
+    "eyebrow": "About RCM Bharat",
+    "title": "Your trusted partner in Revenue Cycle Management",
+    "text": "RCM Bharat, one of India's leading providers of Revenue Cycle Management services, helps healthcare organisations streamline the financial side of patient care through reliable, efficient RCM solutions. We specialise in managing the complete revenue cycle—from medical billing and coding to claims management, payment posting, denial management, and accounts receivable follow-up.",
+    "chips": [
+      "Headquartered in Noida, UP (Delhi NCR)",
+      "End-to-end RCM",
+      "Technology-driven"
+    ],
+    "image": "/About US.png"
+  },
+  "whatIs": {
+    "eyebrow": "What is RCM Bharat?",
+    "title": "Financial performance, engineered end-to-end",
+    "paragraphs": [
+      "RCM Bharat is a healthcare Revenue Cycle Management company dedicated to helping healthcare providers optimise their financial performance through efficient, technology-driven solutions.",
+      "We offer comprehensive end-to-end RCM services, including medical billing, medical coding, claims submission, denial management, payment posting, accounts receivable management, and revenue optimisation.",
+      "Our experienced team works closely with healthcare organisations to streamline billing processes, reduce administrative burden, improve claim accuracy, and strengthen overall financial performance."
+    ],
+    "stepsTitle": "The revenue cycle, simplified",
+    "steps": [
+      {
+        "title": "Patient Registration",
+        "desc": "Capture accurate demographic and insurance details from the first point of contact."
+      },
+      {
+        "title": "Coding & Billing",
+        "desc": "Translate clinical documentation into accurate, compliant codes and claims."
+      },
+      {
+        "title": "Submission & Follow-up",
+        "desc": "Submit claims promptly and pursue denials with structured follow-up."
+      },
+      {
+        "title": "Payment Posting",
+        "desc": "Reconcile payments and close the loop on every account receivable."
+      }
+    ]
+  },
+  "video": {
+    "eyebrow": "Our Work in Motion",
+    "title": "A closer look at how we simplify healthcare RCM",
+    "description": "Explore how RCM Bharat brings together people, processes, and technology to deliver reliable and efficient Revenue Cycle Management solutions.",
+    "englishVideo": "/video/RCM_BHARAT_ENGLISH.mp4",
+    "hindiVideo": "/video/RCM_BHARAT_HINDI.mp4",
+    "poster": "/videos/video_image.png"
+  },
+  "mission": {
+    "title": "Our Mission",
+    "text": "To empower healthcare organisations with reliable, accurate, and efficient Revenue Cycle Management solutions that simplify financial operations, reduce administrative burden, and support long-term business success while enabling providers to focus on exceptional patient care."
+  },
+  "vision": {
+    "title": "Our Vision",
+    "text": "To become a trusted global partner in healthcare Revenue Cycle Management by delivering innovative, technology-enabled solutions that improve operational efficiency, enhance financial performance, and create lasting value for healthcare organisations."
+  },
+  "values": {
+    "eyebrow": "Our Core Values",
+    "title": "What guides how we work",
+    "items": [
+      {
+        "title": "Excellence",
+        "desc": "We are committed to delivering high-quality services with accuracy, consistency, and attention to detail in every aspect of the revenue cycle.",
+        "icon": "Star"
+      },
+      {
+        "title": "Integrity",
+        "desc": "We conduct our business with honesty, transparency, and accountability while maintaining the highest standards of ethics and confidentiality.",
+        "icon": "Shield"
+      },
+      {
+        "title": "Client Success",
+        "desc": "Our clients' growth is our priority. We build long-term partnerships by understanding their challenges and delivering solutions that create measurable business value.",
+        "icon": "Handshake"
+      },
+      {
+        "title": "Innovation",
+        "desc": "We continuously adopt modern technologies and process improvements to simplify complex healthcare operations and deliver better outcomes.",
+        "icon": "Bulb"
+      },
+      {
+        "title": "Compliance",
+        "desc": "We adhere to industry regulations, payer guidelines, and data security standards to ensure every process is accurate, secure, and compliant.",
+        "icon": "Clipboard"
+      },
+      {
+        "title": "Collaboration",
+        "desc": "We believe strong partnerships drive success. By working closely with our clients, we develop tailored RCM solutions that align with their operational and financial goals.",
+        "icon": "Link"
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why Choose RCM Bharat?",
+    "title": "Experienced people, proven process, real accountability",
+    "description": "We combine experienced professionals, proven processes, and technology-driven solutions to deliver end-to-end Revenue Cycle Management tailored to the unique needs of healthcare organisations — improving operational efficiency, reducing administrative burden, and strengthening financial outcomes.",
+    "items": [
+      {
+        "title": "Accelerated Revenue Recovery",
+        "desc": "We prioritise high-impact accounts and strategic follow-ups to improve collections and strengthen cash flow.",
+        "icon": "Cycle"
+      },
+      {
+        "title": "Accurate & Timely Claims Submission",
+        "desc": "Our streamlined billing and coding processes ensure clean claims, reducing errors, denials, and payment delays.",
+        "icon": "Billing"
+      },
+      {
+        "title": "Fast Turnaround Times",
+        "desc": "Efficient workflows enable timely delivery of medical billing, coding, and transcription services without compromising accuracy.",
+        "icon": "CheckCircle"
+      },
+      {
+        "title": "Proactive Denial Management",
+        "desc": "We identify the root causes of denials, manage appeals, and implement corrective actions to improve claim acceptance rates.",
+        "icon": "Shield"
+      },
+      {
+        "title": "Comprehensive Payer Follow-ups",
+        "desc": "Our dedicated team actively follows up with payers to resolve outstanding claims and optimise revenue realisation.",
+        "icon": "Layers"
+      },
+      {
+        "title": "Compliance & Quality Assurance",
+        "desc": "We adhere to industry standards and best practices through robust quality controls and compliance-driven processes.",
+        "icon": "Scale"
+      }
+    ],
+    "closing": "Whether you need support with medical billing, coding, claims management, transcription, insurance verification, or complete revenue cycle management, RCM Bharat is committed to delivering reliable, scalable, and results-driven solutions that empower your organisation to focus on exceptional patient care."
+  }
+}
